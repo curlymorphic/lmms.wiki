@@ -81,6 +81,6 @@ The files used:
 
 [Triangle Saw Sqaure Wavetable Audio](https://github.com/curlymorphic/WikiFiles/blob/master/wt%20octave%20c%20Sin%20Tri%20Saw%20Sq%20MSaw%20Exp%204s%20.wav)
 
-
+[LMMS Demo song Farbro-Tectonic with Wavetable oscillators](https://github.com/curlymorphic/WikiFiles/blob/master/Farbro-Tectonic.wav)
 
 
