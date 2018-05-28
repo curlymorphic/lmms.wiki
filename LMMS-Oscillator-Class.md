@@ -1,6 +1,6 @@
 # LMMS Oscillator Class
 
-The Oscillator class in LMMS is at the very heart of the audio synthesis. It us used to produce oscillating waveforms at various pitches and shapes for use as both an audio and modulation source. The native plugins that currently use the oscillator class as an audio source are:
+The Oscillator class in LMMS is at the very heart of the audio synthesis. It is used to produce oscillating waveforms at various pitches and shapes for use as both an audio and modulation source. The native plugins that currently use the oscillator class as an audio source are:
 * Kicker
 * LB 302
 * Monstro
