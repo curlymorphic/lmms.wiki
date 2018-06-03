@@ -55,10 +55,12 @@ The proposed solution is to use a combination of both methods, where multiple wa
 Initial prototype code has been used to produce the waveforms shown below, where the harmonic content can be clearly identified, with the noise resulting form the aliasing removed.
 
 ![](https://github.com/curlymorphic/WikiFiles/blob/master/WtTriWtSawWtSqShapeSFFT.png)
+![](https://github.com/curlymorphic/WikiFiles/blob/master/MSAW%20EXP%20shape%20EXP.png)
 
 Comparison SFFT plots, identifying the reduction in noise.
 
 ![](https://github.com/curlymorphic/WikiFiles/blob/master/DisWtCompareSFFT.png)
+![](https://github.com/curlymorphic/WikiFiles/blob/master/m%20saw%20exp%20fft%20compare.png)
 
 If and or how this should be implemented into LMMS is the question. Whilst it is possible to replace the existing waveforms, as the aliasing of the oscillator should be considered a bug, this would change the audio and modulation content of all existing projects and presets.
 
